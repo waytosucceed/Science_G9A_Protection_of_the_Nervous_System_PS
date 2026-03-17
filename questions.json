@@ -1,0 +1,87 @@
+{
+  "heading": "G9AU_Protection of the Nervous System",
+  "topics": [
+    {
+      "heading": "Protection of the Nervous System",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "What is a cranium? (2-3 marks)",
+          "text_area": "",
+          "answer": ["The cranium is the bony structure of the skull that protects the brain and supports the face. It is composed of 22 bones divided into the 8 neurocranium (braincase) and 14 viscerocranium (facial bones)"]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Write a note on the cerebellum.",
+          "text_area": "",
+          "answer": ["The cerebellum (\"little brain\") is a crucial hindbrain structure located at the back of the skull, containing over 50% of the brain's neurons despite its small size. It features two hemispheres, a central vermis, and three anatomical lobes (anterior, posterior, and flocculonodular)."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "What is cerebrospinal fluid?  (2-3 marks)",
+          "text_area": "",
+          "answer": ["The fluid that fills up the space between the meninges and inside the brain ventricles, acting as a shock absorber, is known as cerebrospinal fluid."]
+        },
+        {
+          "questionNo": 4,
+          "type": "short",
+          "question": "What is a medial fissure?   (2-3 marks)",
+          "text_area": "",
+          "answer": ["The medial fissure belongs to the ventral surface of the medulla oblongata. It lies beneath the base of the pyramids and is intersected by fascicles of the corticospinal tract, laying the foundation for the pyramidal decussation."]
+        },
+        {
+          "questionNo": 5,
+          "type": "short",
+          "question": "What is the hindbrain? (2-3 marks)",
+          "text_area": "",
+          "answer": ["The hindbrain (rhombencephalon) is a major posterior region of the brain, comprising the medulla oblongata, pons, and cerebellum. It connects the brain to the spinal cord and controls essential autonomic functions, including breathing, heart rate, sleep cycles, and balance."]
+        },
+        {
+          "questionNo": 6,
+          "type": "short",
+          "question": "What is the midbrain? (2-3 marks)",
+          "text_area": "",
+          "answer": ["The midbrain is situated below the thalamus, which connects the forebrain to the hindbrain. It plays a major role in motor coordination, eye movement, visual reflexes, auditory response, and involuntary muscle movements."]
+        },
+        {
+          "questionNo": 7,
+          "type": "short",
+          "question": "What are the paired bones in the neurocranium? (2-3 marks)",
+          "text_area": "",
+          "answer": ["The parietal and temporal bones are paired bones in the neurocranium.<br><b>Parietal</b> - This forms the superior and lateral side of the skull<br><b>Temporal</b> -  This forms the lower side of the skull and contains auditory/vestibular organs"]
+        },
+        {
+          "questionNo": 8,
+          "type": "short",
+          "question": "Explain the following terms   (2-3 marks)<br>a. Frontal<br>b. Ethnoid<br>c. Temporal",
+          "text_area": "",
+          "answer": ["<b>Frontal:</b> It is an unpaired bone that forms the forehead and the superior portion of the orbit<br><b>Ethmoid:</b> It is an unpaired bone that separates the nasal cavity from the brain<br><b>Temporal (2):</b> This forms the lower side of the skull and contains auditory/vestibular organs"]
+        },
+        {
+          "questionNo": 9,
+          "type": "long",
+          "question": " What are the different layers involved in the protection of the nervous system? (4-5 marks)",
+          "text_area": "",
+          "answer": ["The layers involved in the protection of the nervous system are as follows<br><b>Bony structure:</b> The brain is protected by the skull (cranium), while the vertebral column protects the spinal cord.<br><b>Meninges:</b> Three membranes (dura mater, arachnoid mater, and pia mater) surround the central nervous system.<br><b>Cerebrospinal fluid (CSF):</b>  This fluid fills the space between the meninges and inside the brain's ventricles, acting as a shock absorber.<br><b>Blood-Brain Barrier:</b>  A barrier that filters blood, allowing essential nutrients to pass while protecting the brain from toxins and pathogens.<br><b>Glial cells:</b>  These cells provide support, nourishment, and insulation to neurons"]
+        },
+        {
+          "questionNo": 10,
+          "type": "long",
+          "question": "Explain the dorsal surface of the medulla oblongata. (4-5 marks)",
+          "text_area": "",
+          "answer": ["The dorsal surface of the medulla oblongata is distinguished in the midline by the dorsal medial sulcus, which is in continuation with its spinal counterpart.<br><br><b>Dorsal surface:</b><br>Dorsal medial sulcus: It is a prominent fissure along the midline of the dorsal surface, continuous with its spinal counterpart.<br>Gracile Tubercle: Parallel to the dorsal medial sulcus, formed by fibres ascending from the spinal cord, houses the gracile nucleus in its cranial part, forming the gracile tubercle.<br>The cuneate tubercle, adjacent to the gracile fasciculus, forms the cuneate tubercle.<br>Trigeminal Tubercle: Lateral to each cuneate nucleus, formed by the spinal nucleus of the trigeminal nerve."]
+        },
+        {
+          "questionNo": 11,
+          "type": "long",
+          "question": "Describe the ventral surface of the medulla oblongata. (4-5 marks)",
+          "text_area": "",
+          "answer": ["<b>Anterior Median Fissure:</b> The midline of the ventral surface is marked by this fissure<br><b>Pyramid:</b> It is the vertical protuberances on either side of the anterior median fissure, formed by corticospinal tract fibres.<br><b>Medial Fissure:</b> It lies beneath the base of the pyramids and is intersected by fascicles of the corticospinal tract, laying the foundation for the pyramidal decussation.<br><b>Sulci:</b> Each section of the ventral surface contains two sulci, posterolateral and anterolateral.<br><b>Olive:</b> An oval structure positioned between the sulci, located posterior and lateral to each pyramid."]
+        }
+      ]
+    }
+  ]
+}
